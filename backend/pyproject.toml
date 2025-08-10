@@ -1,0 +1,3 @@
+[tool.flask]
+app = "app:create_app"
+env_file = ".env"

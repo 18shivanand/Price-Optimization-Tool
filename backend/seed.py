@@ -77,7 +77,7 @@ def main():
         ensure_role('buyer')
         ensure_role('supplier')
         ensure_role('admin')
-        ensure_admin('shivanandsunagar091@gmail.com', 'Admin@123')
+        ensure_admin('admin@gmail.com', 'Admin@123')
         ensure_products()
         total = db.session.query(Product).count()
         print(f'Seeded: roles, admin user, sample products; total products: {total}')

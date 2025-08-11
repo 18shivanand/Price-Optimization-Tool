@@ -165,7 +165,13 @@ export default function Pricing() {
       {/* Filter Bar */}
       <div className="filter-bar">
         <div className="filter-left">
-          <button className="btn btn-back" onClick={() => window.location.href = '/'}>← Back</button>
+          <button className="btn btn-back" onClick={() => window.location.href = '/'}>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M15 10H5" stroke="#58e0e0" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+              <path d="M10 15L5 10L10 5" stroke="#58e0e0" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+            </svg>
+            <span style={{ marginLeft: 6 }}>Back</span>
+          </button>
           <h2 className="page-title">Pricing Optimization</h2>
         </div>
         <div className="filter-center">
@@ -190,8 +196,9 @@ export default function Pricing() {
               onChange={(e) => setSearchTerm(e.target.value)}
               className="search-input"
             />
-            <svg className="search-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            <svg className="search-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <circle cx="9" cy="9" r="7" stroke="#58e0e0" strokeWidth="2"/>
+              <line x1="15" y1="15" x2="19" y2="19" stroke="#58e0e0" strokeWidth="2" strokeLinecap="round"/>
             </svg>
           </div>
           <div className="category-filter">
@@ -206,7 +213,14 @@ export default function Pricing() {
               ))}
             </select>
           </div>
-          <button className="btn btn-filter">Filter</button>
+          <button className="btn btn-filter">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+              <path d="M2 4H16" stroke="#58e0e0" strokeWidth="2" strokeLinecap="round"/>
+              <path d="M5 9H13" stroke="#58e0e0" strokeWidth="2" strokeLinecap="round"/>
+              <path d="M8 14H10" stroke="#58e0e0" strokeWidth="2" strokeLinecap="round"/>
+            </svg>
+            <span style={{ marginLeft: 4 }}>Filter</span>
+          </button>
         </div>
       </div>
 
